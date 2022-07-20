@@ -1,0 +1,1 @@
+I can never remember the {username}.github.io/{reponame}format when I want to play, so here's the link: https://mysterymagination.github.io/adventures-of-mooty-wort/
